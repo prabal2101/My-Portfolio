@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prabal Pratap Singh Chouhan | Portfolio | Software Engineer</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Professional portfolio of Prabal Pratap Singh Chouhan, an ambitious Software Engineer specializing in MERN Stack, Data Science, and Cloud Architectures.">
+  <meta name="keywords" content="Prabal Pratap Singh Chouhan, Software Engineer, Full Stack Developer, MERN Stack, React, C++, Python, Data Science, Oracle Cloud, AWS, Portfolio">
+  <meta name="author" content="Prabal Pratap Singh Chouhan">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Background Overlays -->
+  <div class="bg-grid-overlay"></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span>&lt;</span>Prabal Pratap<span>/&gt;</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#recruiter" class="nav-link">Recruiter Info</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="#contact" class="btn btn-secondary btn-sm"><i class="fa-solid fa-paper-plane"></i> Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-spotlight"></div>
+    <div class="bg-faded-words">
+      <span class="bg-word build">BUILD</span>
+      <span class="bg-word create">CREATE</span>
+      <span class="bg-word solve">SOLVE</span>
+      <span class="bg-word learn">LEARN</span>
+    </div>
+    <div class="container hero-container reveal-element">
+      <span class="hero-label">SOFTWARE ENGINEER IN PROGRESS</span>
+      <h1 class="hero-headline">Building Real-World<br>Solutions Through Code</h1>
+      <p class="hero-subheading">
+        Computer Science Undergraduate specializing in Full Stack Development, Data Structures & Algorithms, Data Science, and modern software engineering practices.
+      </p>
+      
+      <div class="hero-branding">
+        <span class="hero-name">Prabal Pratap Singh Chouhan</span>
+        <span class="hero-title-sub">Software Developer in Progress</span>
+        <span class="hero-stack">MERN Stack &bull; C++ &bull; Python &bull; Data Science</span>
+      </div>
+      
+      <p class="hero-intro">
+        I'm Prabal Pratap Singh Chouhan, a Computer Science undergraduate passionate about building scalable applications, solving meaningful problems, and continuously expanding my technical expertise through real-world projects and modern technologies.
+      </p>
+      
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+       <a href="assets/master resume.pdf" download>
+    <button class="btn btn-secondary">
+        Download Resume
+    </button>
+</a>
+        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recruiter Quick Access Section -->
+  <section class="recruiter-section" id="recruiter">
+    <div class="container">
+      <div class="section-header reveal-element">
+        <span class="section-tag">Recruiting Summary</span>
+        <h2 class="section-title">Quick Access Dashboard</h2>
+      </div>
+      <div class="recruiter-grid">
+        <!-- Recruiter Overview Panel -->
+        <div class="recruiter-dashboard reveal-element">
+          <div class="dashboard-status">
+            <span class="status-label">Current Status</span>
+            <span class="status-badge"><span class="status-dot"></span> Open to Internship and Software Development Opportunities</span>
+          </div>
+          <div class="dashboard-group">
+            <h4>Preferred Roles</h4>
+            <div class="role-tags">
+              <span class="role-tag">Software Developer</span>
+              <span class="role-tag">Software Engineer</span>
+              <span class="role-tag">Full Stack Developer</span>
+              <span class="role-tag">MERN Stack Developer</span>
+            </div>
+          </div>
+          <div class="dashboard-group">
+            <h4>Core Technologies</h4>
+            <div class="availability-tags">
+              <span class="tech-badge">C++</span>
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">React</span>
+              <span class="tech-badge">Node.js</span>
+              <span class="tech-badge">MongoDB</span>
+              <span class="tech-badge">TypeScript</span>
+              <span class="tech-badge">Java</span>
+            </div>
+          </div>
+          <div class="dashboard-actions">
+            <a href="#contact" class="btn btn-primary">
+              <i class="fa-solid fa-envelope"></i> Reach Out Directly
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Tabs for Education & Achievements -->
+        <div class="resume-preview-container reveal-element delay-100">
+          <div class="resume-tabs">
+            <button class="resume-tab active" data-tab="res-education">Education Timeline</button>
+            <button class="resume-tab" data-tab="res-skills">Quick Overview</button>
+            <button class="resume-tab" data-tab="res-certifications">Certifications Summary</button>
+            <button class="resume-tab" data-tab="res-achievements">Academic Work</button>
+          </div>
+          <div class="resume-content">
+            <!-- Education Tab (Elegant Timeline) -->
+            <div class="resume-pane active" id="res-education">
+              <div class="education-timeline">
+                <div class="edu-item">
+                  <div class="edu-dot"></div>
+                  <div class="edu-header">
+                    <h4 class="edu-title">B.Tech Computer Science</h4>
+                    <span class="edu-date">2023 - 2027</span>
+                  </div>
+                  <span class="edu-subtitle">RGPV University</span>
+                  <p class="edu-desc">Undergraduate engineering degree specializing in computer science fundamentals, system operations, and advanced database architectures.</p>
+                </div>
+                <div class="edu-item">
+                  <div class="edu-dot"></div>
+                  <div class="edu-header">
+                    <h4 class="edu-title">Higher Secondary Education (PCM)</h4>
+                    <span class="edu-date">2021 - 2023</span>
+                  </div>
+                  <span class="edu-subtitle">N.S. Singhvi Higher Secondary School</span>
+                  <p class="edu-desc">Focused on Physics, Chemistry, and Mathematics (PCM) with strong mathematical analytical foundations.</p>
+                </div>
+                <div class="edu-item">
+                  <div class="edu-dot"></div>
+                  <div class="edu-header">
+                    <h4 class="edu-title">Secondary Education</h4>
+                    <span class="edu-date">2008 - 2021</span>
+                  </div>
+                  <span class="edu-subtitle">St. Thomas School</span>
+                  <p class="edu-desc">Completed secondary schooling with academic accolades in logical reasoning and science streams.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Quick Overview Tab -->
+            <div class="resume-pane" id="res-skills">
+              <div class="resume-item">
+                <h4 class="resume-item-title" style="margin-bottom: 10px;">Core Proficiencies</h4>
+                <div class="role-tags" style="margin-bottom: 20px;">
+                  <span class="role-tag">Data Structures & Algorithms</span>
+                  <span class="role-tag">Object-Oriented Programming (OOP)</span>
+                  <span class="role-tag">Database Management Systems</span>
+                  <span class="role-tag">Full Stack MERN Web Development</span>
+                  <span class="role-tag">Generative AI Concepts</span>
+                  <span class="role-tag">Cloud Infrastructure Architecture</span>
+                </div>
+                <h4 class="resume-item-title" style="margin-bottom: 10px;">Cloud Credentials</h4>
+                <div class="role-tags">
+                  <span class="tech-badge">AWS Academy Graduate</span>
+                  <span class="tech-badge">Oracle AI Certified</span>
+                  <span class="tech-badge">Oracle Database Certified</span>
+                </div>
+              </div>
+            </div>
+
+      <!-- Certifications Tab -->
+<div class="resume-pane" id="res-certifications">
+  <div class="resume-cert-grid">
+
+    <div class="resume-cert-card">
+      <span class="resume-cert-title">
+        Oracle Cloud Infrastructure 2025 – Certified Generative AI Professional
+      </span>
+      <span class="resume-cert-issuer">
+        Oracle • Generative AI • Prompt Engineering • LLM Fundamentals
+      </span>
+    </div>
+
+    <div class="resume-cert-card">
+      <span class="resume-cert-title">
+        AWS Academy Graduate – Cloud Foundations
+      </span>
+      <span class="resume-cert-issuer">
+        AWS Academy • Cloud Computing • AWS Services • Security Fundamentals
+      </span>
+    </div>
+
+    <div class="resume-cert-card">
+      <span class="resume-cert-title">
+        Oracle Cloud Database Services Certified
+      </span>
+      <span class="resume-cert-issuer">
+        Oracle • Cloud Databases • Database Administration • Data Management
+      </span>
+    </div>
+
+    <div class="resume-cert-card">
+      <span class="resume-cert-title">
+        Google Analytics Certification
+      </span>
+      <span class="resume-cert-issuer">
+        Google • Web Analytics • User Behaviour Analysis • Data-Driven Insights
+      </span>
+    </div>
+
+  </div>
+</div>
+
+            <!-- Academic Work Tab -->
+            <div class="resume-pane" id="res-achievements">
+              <div class="resume-item">
+                <div class="resume-item-header">
+                  <div>
+                    <h4 class="resume-item-title">Technical Project Development</h4>
+                    <span class="resume-item-subtitle">Full Stack & AI Architectures</span>
+                  </div>
+                </div>
+                <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 6px;">
+                  Designed, developed, and deployed full-stack database-driven platforms and AI voice utility clones that solve inventory tracking and real-time coordination problems.
+                </p>
+              </div>
+              <div class="resume-item">
+                <div class="resume-item-header">
+                  <div>
+                    <h4 class="resume-item-title">CS Fundamentals Foundations</h4>
+                    <span class="resume-item-subtitle">Problem Solving</span>
+                  </div>
+                </div>
+                <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 6px;">
+                  Built strong competencies in algorithm design and database structure queries through continuous conceptual reviews and lab implementations.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Story Section -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal-element">
+          <span class="section-tag">My Story</span>
+          <h2 class="section-title">Professional Snapshot</h2>
+          <p>
+            I am a Computer Science undergraduate with a strong passion for software engineering, full-stack development, and emerging technologies. Driven by curiosity and a commitment to continuous growth, I enjoy designing and building technology solutions that address real-world challenges while delivering meaningful user experiences.
+          </p>
+          <p>
+            My technical interests span Full Stack Development, Data Structures & Algorithms, Data Science, Cloud Technologies, and Generative AI. Through hands-on projects, industry-recognized certifications, and self-driven learning, I continuously refine my technical expertise and strengthen my understanding of modern software development principles.
+          </p>
+        </div>
+        
+        <!-- Beyond Technology Badminton Highlight -->
+        <div class="reveal-element delay-100" style="display: flex; flex-direction: column; gap: 24px;">
+          <div class="achievement-card badminton" id="beyond-tech">
+            <div class="achievement-icon-wrapper">
+              <i class="fa-solid fa-medal"></i>
+            </div>
+            <div class="achievement-info">
+              <h4>Beyond Technology</h4>
+              <p>Former Pre-National Badminton Player representing Madhya Pradesh at the competitive state level. Representing my state nurtured structured discipline, consistency, and resilience under pressure.</p>
+              <div class="achievement-pillars">
+                <span class="pillar-badge">Discipline</span>
+                <span class="pillar-badge">Consistency</span>
+                <span class="pillar-badge">Teamwork</span>
+                <span class="pillar-badge">Resilience</span>
+                <span class="pillar-badge">Pressure Performance</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Highlights (Metrics) Section -->
+  <section class="metrics-section" id="highlights">
+    <div class="container" style="padding: 20px 0;">
+      <div class="metrics-grid">
+        <div class="metric-card reveal-element">
+          <div class="metric-icon"><i class="fa-solid fa-diagram-project"></i></div>
+          <span class="metric-number" data-target="5">0</span>
+          <span class="metric-label">Technical Projects</span>
+        </div>
+        <div class="metric-card reveal-element delay-100">
+          <div class="metric-icon"><i class="fa-solid fa-award"></i></div>
+          <span class="metric-number" data-target="7">0</span>
+          <span class="metric-label">Industry Certifications</span>
+        </div>
+        <div class="metric-card reveal-element delay-200">
+          <div class="metric-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <span class="metric-number" data-target="15">0</span>
+          <span class="metric-label">Technologies Explored</span>
+        </div>
+        <div class="metric-card reveal-element delay-300">
+          <div class="metric-icon"><i class="fa-solid fa-calendar-days"></i></div>
+          <span class="metric-number" data-target="3">0</span>
+          <span class="metric-label">Years of Learning</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coding Profile Section -->
+  <section class="coding-profile-section" id="coding-profile">
+    <div class="container">
+      <span class="section-tag">Continuous Coding</span>
+      <h2 class="section-title">Coding Profile</h2>
+      <div class="coding-profile-grid">
+        <div class="coding-profile-card reveal-element">
+          <h3>Problem Solving Focus</h3>
+          <p>
+            My algorithm practice centers around standard Data Structures & Algorithms. I use C++ for optimized execution speed and performance, regularly tackling problems in arrays, trees, dynamic programming, and graphs. This training develops analytical clarity and structures my engineering mindset.
+          </p>
+          <div class="profile-stats-grid">
+            <div class="profile-stat">
+              <div class="profile-stat-val">300+</div>
+              <div class="profile-stat-lbl">DSA Problems Solved</div>
+            </div>
+            <div class="profile-stat">
+              <div class="profile-stat-val">C++ & Java</div>
+              <div class="profile-stat-lbl">Primary Lang</div>
+            </div>
+            <div class="profile-stat">
+              <div class="profile-stat-val">Active</div>
+              <div class="profile-stat-lbl">DSA Journey Status</div>
+            </div>
+          </div>
+        </div>
+        <div class="coding-profile-card reveal-element delay-100">
+          <h3>GitHub Profile & Codebase</h3>
+          <p>
+            I host all my software implementations on GitHub, maintaining modular repository structures and clear README documentations. I believe clean Git logs are a software developer's secondary resume.
+          </p>
+          <div style="margin-top: auto;">
+            <a href="https://github.com/prabal2101" target="_blank" class="btn btn-primary" style="width: 100%;">
+              <i class="fa-brands fa-github"></i> Visit prabal2101 on GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Interactive Section -->
+  <section class="skills-section" id="skills">
+    <div class="container">
+      <div class="section-header reveal-element">
+        <span class="section-tag">Expertise</span>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <!-- Programming -->
+        <div class="skills-card reveal-element">
+          <div class="skills-card-header">
+            <div class="skills-card-icon"><i class="fa-solid fa-code"></i></div>
+            <h3 class="skills-card-title">Programming</h3>
+          </div>
+          <div class="skill-chips-container">
+            <span class="tech-chip">C++</span>
+            <span class="tech-chip">Python</span>
+            <span class="tech-chip">Java</span>
+          </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skills-card reveal-element delay-100">
+          <div class="skills-card-header">
+            <div class="skills-card-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <h3 class="skills-card-title">Frontend</h3>
+          </div>
+          <div class="skill-chips-container">
+            <span class="tech-chip">React.js</span>
+            <span class="tech-chip">JavaScript</span>
+            <span class="tech-chip">TypeScript</span>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skills-card reveal-element delay-200">
+          <div class="skills-card-header">
+            <div class="skills-card-icon"><i class="fa-solid fa-server"></i></div>
+            <h3 class="skills-card-title">Backend</h3>
+          </div>
+          <div class="skill-chips-container">
+            <span class="tech-chip">Node.js</span>
+            <span class="tech-chip">Express.js</span>
+            <span class="tech-chip">MongoDB</span>
+          </div>
+        </div>
+
+        <!-- Computer Science -->
+        <div class="skills-card reveal-element">
+          <div class="skills-card-header">
+            <div class="skills-card-icon"><i class="fa-solid fa-gears"></i></div>
+            <h3 class="skills-card-title">Computer Science</h3>
+          </div>
+          <div class="skill-chips-container">
+            <span class="tech-chip">DSA</span>
+            <span class="tech-chip">DBMS</span>
+            <span class="tech-chip">OOPs</span>
+            <span class="tech-chip">Operating Systems</span>
+          </div>
+        </div>
+
+        <!-- AI & Data -->
+        <div class="skills-card reveal-element delay-100">
+          <div class="skills-card-header">
+            <div class="skills-card-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3 class="skills-card-title">AI & Data</h3>
+          </div>
+          <div class="skill-chips-container">
+            <span class="tech-chip">Generative AI</span>
+            <span class="tech-chip">Data Analysis</span>
+          </div>
+        </div>
+
+        <!-- Cloud -->
+        <div class="skills-card reveal-element delay-200">
+          <div class="skills-card-header">
+            <div class="skills-card-icon"><i class="fa-solid fa-cloud"></i></div>
+            <h3 class="skills-card-title">Cloud</h3>
+          </div>
+          <div class="skill-chips-container">
+            <span class="tech-chip">AWS</span>
+            <span class="tech-chip">Oracle Cloud</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Showcase Section -->
+  <section class="projects-section" id="projects">
+    <div class="container">
+      <div class="section-header reveal-element">
+        <span class="section-tag">Works</span>
+        <h2 class="section-title">Technical Case Studies</h2>
+      </div>
+
+      <div class="projects-container">
+        
+        <!-- Case Study 1: Library Book Tracker System -->
+        <div class="project-card flagship-left reveal-element" id="project-library">
+          <div class="project-visual">
+            <span class="project-badge-flagship">Featured Project</span>
+            <!-- CSS Browser-Mockup wrapping screenshot -->
+            <div class="browser-mockup">
+              <div class="browser-header">
+                <div class="browser-dots">
+                  <span class="browser-dot red"></span>
+                  <span class="browser-dot yellow"></span>
+                  <span class="browser-dot green"></span>
+                </div>
+                <div class="browser-address">library-tracker.prabal.dev</div>
+              </div>
+              <div class="project-visual-wrapper">
+                <img src="assets/library_tracker_mockup.png" alt="Library Book Tracker Mockup" class="project-image">
+              </div>
+            </div>
+            <div class="project-glow-overlay"></div>
+          </div>
+          <div class="project-details">
+            <h3 class="project-title">Library Book Tracker System</h3>
+            <p class="project-overview">
+              A comprehensive library inventory solution that simplifies catalog management, automates issue/return cycles, and improves book discovery with real-time status trackers.
+            </p>
+            
+            <div class="project-details-tabs">
+              <button class="project-tab-btn active" data-proj="lib" data-pane="lib-problem">Problem</button>
+              <button class="project-tab-btn" data-proj="lib" data-pane="lib-features">Features</button>
+              <button class="project-tab-btn" data-proj="lib" data-pane="lib-tech">Architecture</button>
+              <button class="project-tab-btn" data-proj="lib" data-pane="lib-engineering">Engineering</button>
+            </div>
+
+            <div class="project-tab-content">
+              <div class="project-pane active" id="lib-problem">
+                <p><strong>Problem Solved:</strong> Manual library systems suffer from record inaccuracies, lost books, slow searches, and poor inventory oversight. This application automates tracking to ensure 100% record accuracy and instant title lookups.</p>
+              </div>
+              <div class="project-pane" id="lib-features">
+                <p><strong>Key Features:</strong> Book inventory CRUD, live check-in/check-out tracking, search filters (title/author/genre), availability counts, responsive dashboard panels, and record export options.</p>
+              </div>
+              <div class="project-pane" id="lib-tech">
+                <p><strong>Technical Implementation:</strong> Built on the MERN stack with a modular TypeScript structure. Utilizes Express REST API endpoints, mongoose database models, and structured React components for responsive data flows.</p>
+              </div>
+              <div class="project-pane" id="lib-engineering">
+                <p><strong>Scalability & Engineering Decisions:</strong> Implemented indexed queries on MongoDB fields (author/title) for fast text matching. Separated client/server concerns to ensure individual components can be containerized and scaled independently.</p>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span class="project-tag">React.js</span>
+              <span class="project-tag">TypeScript</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">Express.js</span>
+              <span class="project-tag">MongoDB</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/prabal2101" target="_blank" class="btn btn-sm btn-secondary"><i class="fa-brands fa-github"></i> Repository</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case Study 2: Blood Donation Management System -->
+        <div class="project-card flagship-right reveal-element" id="project-blood">
+          <div class="project-details">
+            <h3 class="project-title">Blood Donation Management System</h3>
+            <p class="project-overview">
+              A critical healthcare-focused platform designed to streamline blood stock inventory control, match donors with urgent needs, and coordinate logistics between blood banks and hospitals.
+            </p>
+            
+            <div class="project-details-tabs">
+              <button class="project-tab-btn active" data-proj="blood" data-pane="blood-problem">Problem</button>
+              <button class="project-tab-btn" data-proj="blood" data-pane="blood-features">Features</button>
+              <button class="project-tab-btn" data-proj="blood" data-pane="blood-tech">Architecture</button>
+              <button class="project-tab-btn" data-proj="blood" data-pane="blood-engineering">Engineering</button>
+            </div>
+
+            <div class="project-tab-content">
+              <div class="project-pane active" id="blood-problem">
+                <p><strong>Problem Solved:</strong> During medical emergencies, finding matched blood donors in close proximity is extremely difficult. This application coordinates real-time donors with hospitals to cut donation request times down from hours to minutes.</p>
+              </div>
+              <div class="project-pane" id="blood-features">
+                <p><strong>Key Features:</strong> Donor registration & verification, blood group inventory tracking, location-based searches, urgent request broadcasts, hospital dashboard, and donor availability status updates.</p>
+              </div>
+              <div class="project-pane" id="blood-tech">
+                <p><strong>Technical Implementation:</strong> Implements relational-like document referencing in MongoDB for donor-to-request logs. Employs JWT authentication and role-based routes for hospital administrative dashboards.</p>
+              </div>
+              <div class="project-pane" id="blood-engineering">
+                <p><strong>Scalability & Engineering Decisions:</strong> Selected geo-indexing queries to locate nearby donors efficiently. Used server-side input validation structures to prevent data corruption in critical health logs.</p>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span class="project-tag">JAVA</span>
+              <span class="project-tag">Servelet</span>
+              <span class="project-tag">JSP</span>
+              <span class="project-tag">MySQL</span>
+              <span class="project-tag">HTML/CSS</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/prabal2101" target="_blank" class="btn btn-sm btn-secondary"><i class="fa-brands fa-github"></i> Repository</a>
+            </div>
+          </div>
+          <div class="project-visual">
+            <span class="project-badge-flagship">Featured Project</span>
+            <!-- CSS Browser-Mockup wrapping screenshot -->
+            <div class="browser-mockup">
+              <div class="browser-header">
+                <div class="browser-dots">
+                  <span class="browser-dot red"></span>
+                  <span class="browser-dot yellow"></span>
+                  <span class="browser-dot green"></span>
+                </div>
+                <div class="browser-address">blood-donation.prabal.dev</div>
+              </div>
+              <div class="project-visual-wrapper">
+                <img src="assets/blood_donation_mockup.png" alt="Blood Donation Management Mockup" class="project-image">
+              </div>
+            </div>
+            <div class="project-glow-overlay"></div>
+          </div>
+        </div>
+
+        <!-- Case Study 3: AI Crypto Dashboard -->
+        <div class="project-card flagship-left reveal-element" id="project-crypto">
+          <div class="project-visual">
+            <span class="project-badge-flagship">Featured Project</span>
+            <!-- CSS Browser-Mockup wrapping screenshot -->
+            <div class="browser-mockup">
+              <div class="browser-header">
+                <div class="browser-dots">
+                  <span class="browser-dot red"></span>
+                  <span class="browser-dot yellow"></span>
+                  <span class="browser-dot green"></span>
+                </div>
+                <div class="browser-address">crypto-dashboard.prabal.dev</div>
+              </div>
+              <div class="project-visual-wrapper">
+                <img src="assets/crypto_dashboard_mockup.png?v=2" alt="AI Crypto Dashboard UI Mockup" class="project-image">
+              </div>
+            </div>
+            <div class="project-glow-overlay"></div>
+          </div>
+          <div class="project-details">
+            <h3 class="project-title">AI Crypto Dashboard</h3>
+            <p class="project-overview">
+              A real-time cryptocurrency price tracker and analytical dashboard utilizing CoinGecko REST APIs to fetch live market charts.
+            </p>
+            
+            <div class="project-details-tabs">
+              <button class="project-tab-btn active" data-proj="crypto" data-pane="crypto-problem">Problem</button>
+              <button class="project-tab-btn" data-proj="crypto" data-pane="crypto-features">Features</button>
+              <button class="project-tab-btn" data-proj="crypto" data-pane="crypto-tech">Architecture</button>
+              <button class="project-tab-btn" data-proj="crypto" data-pane="crypto-engineering">Engineering</button>
+            </div>
+
+            <div class="project-tab-content">
+              <div class="project-pane active" id="crypto-problem">
+                <p><strong>Problem Solved:</strong> Financial dashboards require high-frequency updates and clean visual representation of volatile market trends without overloading client networks.</p>
+              </div>
+              <div class="project-pane" id="crypto-features">
+                <p><strong>Key Features:</strong> Real-time cryptocurrency data using CoinGecko API, Interactive price charts and visualizations, Market capitalization tracking, Top gainers/losers monitoring, Responsive interface, and Live crypto search.</p>
+              </div>
+              <div class="project-pane" id="crypto-tech">
+                <p><strong>Technical Implementation:</strong> Built on React with Chart.js configurations. Fetches asynchronous REST API payloads dynamically and maps trend calculations to visual chart flows.</p>
+              </div>
+              <div class="project-pane" id="crypto-engineering">
+                <p><strong>Scalability & Engineering Decisions:</strong> Configured local cache storage policies for queries to respect public endpoint rate limits and avoid data fetch blockage.</p>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span class="project-tag">React.js</span>
+              <span class="project-tag">JavaScript</span>
+              <span class="project-tag">CoinGecko API</span>
+              <span class="project-tag">Chart.js</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/prabal2101" target="_blank" class="btn btn-sm btn-secondary"><i class="fa-brands fa-github"></i> Repository</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Case Study 4: Voice Assistant Clone -->
+        <div class="project-card flagship-right reveal-element" id="project-voice">
+          <div class="project-details">
+            <h3 class="project-title">Voice Assistant Clone</h3>
+            <p class="project-overview">
+              A voice-enabled virtual assistant capable of understanding user commands, processing speech input, and generating intelligent vocal outputs.
+            </p>
+            
+            <div class="project-details-tabs">
+              <button class="project-tab-btn active" data-proj="voice" data-pane="voice-problem">Problem</button>
+              <button class="project-tab-btn" data-proj="voice" data-pane="voice-features">Features</button>
+              <button class="project-tab-btn" data-proj="voice" data-pane="voice-tech">Architecture</button>
+              <button class="project-tab-btn" data-proj="voice" data-pane="voice-engineering">Engineering</button>
+            </div>
+
+            <div class="project-tab-content">
+              <div class="project-pane active" id="voice-problem">
+                <p><strong>Problem Solved:</strong> Constructing voice workflows that convert spoken audio commands into code triggers with high accuracy and low processing latency.</p>
+              </div>
+              <div class="project-pane" id="voice-features">
+                <p><strong>Key Features:</strong> Speech-to-text processing, Voice command recognition, Text-to-speech responses, AI-powered interactions, Real-time conversational workflow, and Natural language understanding.</p>
+              </div>
+              <div class="project-pane" id="voice-tech">
+                <p><strong>Technical Implementation:</strong> Engineered with Python pipelines, integrating SpeechRecognition algorithms, Pyttsx3 text-to-speech engine models, and third-party AI APIs.</p>
+              </div>
+              <div class="project-pane" id="voice-engineering">
+                <p><strong>Scalability & Engineering Decisions:</strong> Configured concurrent audio recording threads to maintain constant microphone capture, processing inputs on active background loops.</p>
+              </div>
+            </div>
+
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Speech Recognition</span>
+              <span class="project-tag">Text-To-Speech</span>
+              <span class="project-tag">AI APIs</span>
+            </div>
+
+            <div class="project-links">
+              <a href="https://github.com/prabal2101" target="_blank" class="btn btn-sm btn-secondary"><i class="fa-brands fa-github"></i> Repository</a>
+            </div>
+          </div>
+          <div class="project-visual">
+            <span class="project-badge-flagship">Featured Project</span>
+            <!-- CSS Browser-Mockup wrapping screenshot -->
+            <div class="browser-mockup">
+              <div class="browser-header">
+                <div class="browser-dots">
+                  <span class="browser-dot red"></span>
+                  <span class="browser-dot yellow"></span>
+                  <span class="browser-dot green"></span>
+                </div>
+                <div class="browser-address">voice-assistant.prabal.dev</div>
+              </div>
+              <div class="project-visual-wrapper">
+                <img src="assets/talking_ai_mockup.png" alt="Voice Assistant Clone Interface" class="project-image">
+              </div>
+            </div>
+            <div class="project-glow-overlay"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Growth Timeline & recognition Section -->
+  <section class="achievements-section" id="timeline">
+    <div class="container">
+      <div class="section-header reveal-element">
+        <span class="section-tag">Milestones</span>
+        <h2 class="section-title">Growth Timeline</h2>
+      </div>
+      
+      <div class="timeline-achievements-container">
+        <!-- Timeline Flow -->
+        <div class="timeline-flow reveal-element">
+          
+          <div class="timeline-node">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2023</div>
+            <div class="timeline-node-card">
+              <h4 class="timeline-node-title">Started B.Tech in Computer Science</h4>
+              <p class="timeline-node-sub">RGPV University</p>
+              <p class="timeline-node-desc">Began formal engineering education, focusing on algorithms, database schemas, object-oriented concepts, and software architecture principles.</p>
+            </div>
+          </div>
+          
+          <div class="timeline-node">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2024</div>
+            <div class="timeline-node-card">
+              <h4 class="timeline-node-title">Expanded into Web Development</h4>
+              <p class="timeline-node-sub">Frontend Architectures</p>
+              <p class="timeline-node-desc">Learned modern JavaScript (ES6+), React state structures, component designs, responsive grids, and API integrations.</p>
+            </div>
+          </div>
+          
+          <div class="timeline-node">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2025</div>
+            <div class="timeline-node-card">
+              <h4 class="timeline-node-title">Built Full Stack Applications</h4>
+              <p class="timeline-node-sub">MERN Stack Integrations</p>
+              <p class="timeline-node-desc">Engineered full-stack platforms with Node.js, Express APIs, and MongoDB schemas, including flagship inventory and healthcare trackers.</p>
+            </div>
+          </div>
+
+          <div class="timeline-node">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2025</div>
+            <div class="timeline-node-card">
+              <h4 class="timeline-node-title">Cloud & AI Certifications</h4>
+              <p class="timeline-node-sub">Oracle & AWS Industry Standards</p>
+              <p class="timeline-node-desc">Earned formal validation in Cloud Architectures (AWS Cloud Foundations) and Generative AI Professional streams (OCI 2025 AI Professional).</p>
+            </div>
+          </div>
+
+          <div class="timeline-node">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">Present</div>
+            <div class="timeline-node-card">
+              <h4 class="timeline-node-title">Advanced Studies</h4>
+              <p class="timeline-node-sub">Generative AI, Data Science & Systems Engineering</p>
+              <p class="timeline-node-desc">Deepening knowledge in large language models, structured prompt design, data analytical libraries in Python, and scalable distributed architectures.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dedicated Premium Certifications Showcase Section -->
+  <section class="certifications-section" id="certifications">
+    <div class="container">
+      <div class="section-header reveal-element">
+        <span class="section-tag">Credentials</span>
+        <h2 class="section-title">Industry Certifications</h2>
+      </div>
+      <div class="certifications-grid reveal-element">
+        
+        <!-- Cert 1: Oracle GenAI (Featured) -->
+        <div class="cert-card featured">
+          <div class="cert-top">
+            <div class="cert-title-group">
+              <h4>OCI 2025 Certified Generative AI Professional</h4>
+              <span class="cert-issuer">Oracle</span>
+            </div>
+            <div class="cert-logo-badge oracle"><i class="fa-solid fa-cube"></i></div>
+          </div>
+          <div class="cert-details-block">
+            <h5>Skills Learned</h5>
+            <div class="cert-tech-list">
+              <span class="cert-tech-tag">Generative AI</span>
+              <span class="cert-tech-tag">Prompt Engineering</span>
+              <span class="cert-tech-tag">Large Language Models</span>
+              <span class="cert-tech-tag">Responsible AI</span>
+            </div>
+          </div>
+          <div class="cert-bottom">
+            <span class="cert-tech">Oracle Cloud</span>
+            <span class="cert-year">2025</span>
+          </div>
+        </div>
+
+        <!-- Cert 2: AWS Academy (Featured) -->
+        <div class="cert-card featured">
+          <div class="cert-top">
+            <div class="cert-title-group">
+              <h4>AWS Academy Graduate - Cloud Foundations</h4>
+              <span class="cert-issuer">AWS Academy</span>
+            </div>
+            <div class="cert-logo-badge aws"><i class="fa-brands fa-aws"></i></div>
+          </div>
+          <div class="cert-details-block">
+            <h5>Skills Learned</h5>
+            <div class="cert-tech-list">
+              <span class="cert-tech-tag">Cloud Computing</span>
+              <span class="cert-tech-tag">AWS Services</span>
+              <span class="cert-tech-tag">Cloud Architecture</span>
+              <span class="cert-tech-tag">Security Fundamentals</span>
+            </div>
+          </div>
+          <div class="cert-bottom">
+            <span class="cert-tech">AWS Cloud</span>
+            <span class="cert-year">2025</span>
+          </div>
+        </div>
+
+        <!-- Cert 3: Oracle Cloud Database Services (Featured) -->
+        <div class="cert-card featured">
+          <div class="cert-top">
+            <div class="cert-title-group">
+              <h4>Oracle Cloud Database Services Certified</h4>
+              <span class="cert-issuer">Oracle</span>
+            </div>
+            <div class="cert-logo-badge oracle"><i class="fa-solid fa-database"></i></div>
+          </div>
+          <div class="cert-details-block">
+            <h5>Skills Learned</h5>
+            <div class="cert-tech-list">
+              <span class="cert-tech-tag">Cloud Databases</span>
+              <span class="cert-tech-tag">Oracle Cloud</span>
+              <span class="cert-tech-tag">Database Administration</span>
+            </div>
+          </div>
+          <div class="cert-bottom">
+            <span class="cert-tech">OCI Database</span>
+            <span class="cert-year">2025</span>
+          </div>
+        </div>
+
+        <!-- Cert 4: Google Analytics -->
+        <div class="cert-card">
+          <div class="cert-top">
+            <div class="cert-title-group">
+              <h4>Google Analytics Certification</h4>
+              <span class="cert-issuer">Google</span>
+            </div>
+            <div class="cert-logo-badge google"><i class="fa-brands fa-google"></i></div>
+          </div>
+          <div class="cert-details-block">
+            <h5>Skills Learned</h5>
+            <div class="cert-tech-list">
+              <span class="cert-tech-tag">Data Analytics</span>
+              <span class="cert-tech-tag">User Behaviour Analysis</span>
+              <span class="cert-tech-tag">Digital Performance Measurement</span>
+            </div>
+          </div>
+          <div class="cert-bottom">
+            <span class="cert-tech">GA4 / Analytics</span>
+            <span class="cert-year">2025</span>
+          </div>
+        </div>
+
+        <!-- Cert 5: SQL Relational Databases -->
+        <div class="cert-card">
+          <div class="cert-top">
+            <div class="cert-title-group">
+              <h4>SQL and Relational Databases 101</h4>
+              <span class="cert-issuer">Cognitive Class / IBM</span>
+            </div>
+            <div class="cert-logo-badge ibm"><i class="fa-solid fa-server"></i></div>
+          </div>
+          <div class="cert-details-block">
+            <h5>Skills Learned</h5>
+            <div class="cert-tech-list">
+              <span class="cert-tech-tag">SQL Queries</span>
+              <span class="cert-tech-tag">Database Design</span>
+              <span class="cert-tech-tag">Query Optimization</span>
+              <span class="cert-tech-tag">Data Management</span>
+            </div>
+          </div>
+          <div class="cert-bottom">
+            <span class="cert-tech">SQL</span>
+            <span class="cert-year">2024</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <div class="container" style="text-align: center;">
+      <div class="section-header reveal-element">
+        <span class="section-tag">CONNECT</span>
+        <h2 class="section-title" style="font-size: 2.5rem; margin-top: 8px;">Let's Build Something Meaningful Together</h2>
+        <p class="section-desc" style="max-width: 650px; margin: 16px auto 0; color: var(--text-secondary); font-size: 1.05rem; line-height: 1.6;">
+          Open to software engineering opportunities, technical collaborations, internships, and conversations around technology.
+        </p>
+      </div>
+      
+      <div class="contact-chips-container reveal-element">
+        <button class="contact-chip copy-btn" data-copy="prabal07140@gmail.com" aria-label="Copy Email">
+          <i class="fa-solid fa-envelope"></i> <span>Email</span>
+        </button>
+        <a href="https://www.linkedin.com/in/prabal2101" target="_blank" class="contact-chip" aria-label="Open LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i> <span>LinkedIn</span>
+        </a>
+        <a href="https://github.com/prabal2101" target="_blank" class="contact-chip" aria-label="Open GitHub">
+          <i class="fa-brands fa-github"></i> <span>GitHub</span>
+        </a>
+        <button class="contact-chip copy-btn" data-copy="Indore, Madhya Pradesh, India" aria-label="Copy Location">
+          <i class="fa-solid fa-location-dot"></i> <span>Location</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo">
+            <span>&lt;</span>Prabal Pratap Singh Chouhan<span>/&gt;</span>
+          </a>
+          <p class="footer-tagline">Computer Science Undergraduate | MERN Stack Developer</p>
+          <p class="footer-tagline" style="font-weight: 500;">Building Real-World Solutions Through Code</p>
+          <span class="footer-motto">Code. Learn. Improve. Repeat.</span>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="#hero" class="footer-link">Home</a></li>
+            <li><a href="#recruiter" class="footer-link">Recruiter Info</a></li>
+            <li><a href="#about" class="footer-link">About</a></li>
+            <li><a href="#skills" class="footer-link">Technical Skills</a></li>
+            <li><a href="#projects" class="footer-link">Projects</a></li>
+            <li><a href="#certifications" class="footer-link">Certifications</a></li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Connect</h5>
+          <ul class="footer-links">
+            <li><a href="https://www.linkedin.com/in/prabal2101" target="_blank" class="footer-link"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a></li>
+            <li><a href="https://github.com/prabal2101" target="_blank" class="footer-link"><i class="fa-brands fa-github"></i> GitHub</a></li>
+            <li><a href="mailto:prabal07140@gmail.com" class="footer-link"><i class="fa-solid fa-envelope"></i> Email</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Prabal Pratap Singh Chouhan. All Rights Reserved.</p>
+        <p>Built with Passion, HTML, Vanilla CSS & JS</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
